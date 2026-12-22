@@ -3,7 +3,7 @@ import sys
 from . import *
 
 answers = { "p01_part1": 208811148,
-            "p01_part2": 0,
+            "p01_part2": 36672000,
            }
 
 def run_func(name):

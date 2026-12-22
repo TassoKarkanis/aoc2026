@@ -31,7 +31,7 @@ def get_data():
         data = [int(l) for l in lines]
     return data
 
-def p01_part1():
+def common(most):
     values = {}
     for n in get_data():
         # initialize
@@ -45,7 +45,8 @@ def p01_part1():
     values = [(k,v) for k, v in values.items()]
 
     # sort by count
-    values = sorted(values, key=lambda p: -p[1])
+    factor = -1 if most else 1
+    values = sorted(values, key=lambda p: factor*p[1])
 
     # product of top 3
     a = values[0][0]
@@ -53,3 +54,10 @@ def p01_part1():
     c = values[2][0]
 
     return a*b*c
+
+def p01_part1():
+    return common(True)
+
+def p01_part2():
+    return common(False)
+    
