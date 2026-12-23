@@ -2,9 +2,16 @@ import sys
 
 from . import *
 
-answers = { "p01_part1": 208811148,
-            "p01_part2": 36672000,
-           }
+answers = {
+    "p01_part1": 208811148,
+    "p01_part2": 36672000,
+    
+    "p02_part1": 3225,
+    "p02_part2": 5455,
+    
+    "p03_part1": 400,
+    "p03_part2": 5455,
+}
 
 def run_func(name):
     f = eval(name)
